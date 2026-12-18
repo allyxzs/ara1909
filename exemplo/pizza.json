@@ -1,0 +1,28 @@
+{
+  "pizzas": 4,
+  "ball_weight_g": 280,
+  "hydration_pct": 65,
+  "salt_pct": 2.5,
+  "ferment_hours": 24,
+  "temp_c": 20,
+  "diameter_cm": 32,
+  "start_at": "18:00",
+  "toppings": [
+    {
+      "name": "tomato sauce",
+      "grams_per_pizza": 80
+    },
+    {
+      "name": "mozzarella",
+      "grams_per_pizza": 100
+    },
+    {
+      "name": "basil",
+      "grams_per_pizza": 5
+    },
+    {
+      "name": "olive oil",
+      "grams_per_pizza": 8
+    }
+  ]
+}
